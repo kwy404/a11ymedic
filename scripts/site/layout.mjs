@@ -51,7 +51,7 @@ export function header(active) {
     <div class="cl-top-end">
       <a class="cl-ver" href="${REPO}/blob/main/CHANGELOG.md" aria-label="v${VERSION} changelog">v${VERSION}</a>
       <a class="cl-icon-btn" href="${REPO}" aria-label="a11ymedic on GitHub">${icons.github}</a>
-      <button type="button" class="cl-icon-btn cl-theme" v-theme-toggle.cycle aria-label="Color theme: follow the system, light or dark" title="Color theme">${themeIcon("system", "system")}${themeIcon("sun", "light")}${themeIcon("moon", "dark")}</button>
+      <button type="button" class="cl-icon-btn cl-theme" v-theme-toggle aria-label="Switch between light and dark theme" title="Light or dark theme">${themeIcon("sun", "light")}${themeIcon("moon", "dark")}</button>
       <button type="button" class="cl-icon-btn cl-menu-btn" aria-controls="cl-menu" aria-expanded="false" :aria-expanded="menu ? 'true' : 'false'" @click="menu = !menu" aria-label="Menu">${icons.menu}</button>
     </div>
   </div>
@@ -138,6 +138,7 @@ export function page({ title, description, path, body, jsonld, active = "", scri
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <meta name="theme-color" content="#fbf5ea" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#102a2f" media="(prefers-color-scheme: dark)">
+  <script>(function(){var r=document.documentElement,m=document.querySelectorAll('meta[name="theme-color"]'),c=[],d,l,i;for(i=0;i<m.length;i++){c.push(m[i].content);var q=m[i].media||"";if(/dark/.test(q))d=m[i].content;else if(/light/.test(q))l=m[i].content}function s(){var t=r.getAttribute("data-theme");for(var j=0;j<m.length;j++)m[j].content=t==="dark"&&d?d:t==="light"&&l?l:c[j]}s();new MutationObserver(s).observe(r,{attributes:true,attributeFilter:["data-theme"]})})();</script>
   <meta property="og:type" content="${path ? "article" : "website"}">
   <meta property="og:site_name" content="a11ymedic">
   <meta property="og:title" content="${esc(title)}">

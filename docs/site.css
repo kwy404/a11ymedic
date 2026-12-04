@@ -218,7 +218,7 @@ p code, li code, td code, dd code, .cl-prose code { background: var(--teal-soft)
 .cl-icon-btn:hover { background: var(--teal-soft); color: var(--ink); }
 .cl-icon-btn .ic { width: 24px; height: 24px; }
 .cl-theme .ic { display: none; }
-.cl-theme:not([data-voodoo-theme-mode]) [data-t="system"], .cl-theme[data-voodoo-theme-mode="system"] [data-t="system"], .cl-theme[data-voodoo-theme-mode="light"] [data-t="light"], .cl-theme[data-voodoo-theme-mode="dark"] [data-t="dark"] { display: block; }
+.cl-theme:not([data-voodoo-theme]) [data-t="light"], .cl-theme[data-voodoo-theme="light"] [data-t="light"], .cl-theme[data-voodoo-theme="dark"] [data-t="dark"] { display: block; }
 .cl-mobile { padding: 8px 0 16px; }
 .cl-mobile .cl-wrap { display: grid; gap: 4px; }
 .cl-mobile .cl-nav-link { padding: 12px 14px; font-size: 17px; }
