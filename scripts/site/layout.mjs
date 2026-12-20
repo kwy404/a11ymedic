@@ -50,7 +50,7 @@ export function header(active) {
     <nav class="cl-nav" aria-label="Main">${NAV.map(link).join("")}</nav>
     <div class="cl-top-end">
       <a class="cl-ver" href="${REPO}/blob/main/CHANGELOG.md" aria-label="v${VERSION} changelog">v${VERSION}</a>
-      <a class="cl-icon-btn" href="${REPO}" aria-label="a11ymedic on GitHub">${icons.github}</a>
+      <a class="cl-icon-btn" href="https://github.com/sponsors/kwy404" rel="noopener" aria-label="Sponsor" title="Sponsor"><svg class="cl-glyph" viewBox="0 0 24 24" style="fill:#ea4aaa;stroke:none" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.2 3 4.5 6.6 4.5c2.2 0 4 1.2 5.4 3.1 1.4-1.9 3.2-3.1 5.4-3.1 3.6 0 5.7 3.7 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg></a><a class="cl-icon-btn" href="${REPO}" aria-label="a11ymedic on GitHub">${icons.github}</a>
       <button type="button" class="cl-icon-btn cl-theme" v-theme-toggle aria-label="Switch between light and dark theme" title="Light or dark theme">${themeIcon("sun", "light")}${themeIcon("moon", "dark")}</button>
       <button type="button" class="cl-icon-btn cl-menu-btn" aria-controls="cl-menu" aria-expanded="false" :aria-expanded="menu ? 'true' : 'false'" @click="menu = !menu" aria-label="Menu">${icons.menu}</button>
     </div>
